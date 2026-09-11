@@ -1,0 +1,12 @@
+Starting AI Office 3D Virtual Workspace...
+Open http://localhost:3000 in your browser to view the 3D office.
+127.0.0.1 - - [07/Aug/2026 07:56:11] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [07/Aug/2026 07:56:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [07/Aug/2026 07:57:17] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [07/Aug/2026 07:57:50] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [07/Aug/2026 07:58:43] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [07/Aug/2026 08:01:05] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [07/Aug/2026 08:01:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [07/Aug/2026 08:02:34] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [07/Aug/2026 08:05:57] "GET / HTTP/1.1" 200 -
+Terminated
